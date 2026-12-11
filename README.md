@@ -1,46 +1,20 @@
-# ZTransit – Chennai Public Transport Assistant
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-## Project Overview
-ZTransit is a public transport assistant designed to help users access Chennai MTC bus information, search bus stops, plan journeys, check bus departures, and view live vehicle locations.
+# Run and deploy your AI Studio app
 
-## API Integration
-**Primary API Provider:** Reclaim Chennai
+This contains everything you need to run your app locally.
 
-**Data Source:** Chennai MTC GTFS and GTFS-Realtime feeds.
+View your app in AI Studio: https://ai.studio/apps/2d17b89d-6456-4b78-8dc8-186dc9cd01bd
 
-## Integrated APIs
+## Run Locally
 
-| API | Method | Purpose |
-|---|---|---|
-| GTFS Feed Catalog | GET | Fetch available transport feeds |
-| MTC Live Status | GET | Check live data status |
-| Vehicle Positions | GET | Retrieve live bus locations |
-| Trip Updates | GET | Retrieve trip and delay information |
-| Journey Planner | GET | Find routes between locations |
-| Stop Search | GET | Search Chennai bus stops |
-| Stop Departures | GET | Retrieve bus departure information |
+**Prerequisites:**  Node.js
 
-## Technologies
-- REST APIs
-- JSON
-- Postman
-- GitHub
-- GTFS / GTFS-Realtime
 
-## API Testing
-All seven API endpoints were tested using Postman. Successful responses included route information, stop details, journey options, vehicle positions, and departure information.
-
-## Postman Collection
-The Postman collection is available in this repository:
-
-`ZTransit.postman_collection.json`
-
-## Future Enhancements
-- User-friendly web/mobile interface
-- Interactive bus tracking map
-- Favourite bus stops
-- Improved journey planning
-- Real-time arrival notifications
-
-## Project Status
-API exploration and initial integration testing completed.
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

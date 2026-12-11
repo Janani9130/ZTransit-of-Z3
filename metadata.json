@@ -1,0 +1,6 @@
+{
+  "name": "ZTransit – Chennai Public Transport Assistant",
+  "description": "Real-time Chennai MTC bus tracker, stop finder, departure board, and journey planner powered by live GTFS-RT and OpenStreetMap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
